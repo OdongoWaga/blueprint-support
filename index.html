@@ -84,6 +84,18 @@
         
        .contact-btn:hover { transform: translateY(-2px); opacity: 0.9; }
 
+        .privacy-section {
+            margin-top: 30px;
+        }
+
+        .privacy-sub {
+            font-weight: 600;
+            color: var(--text-main);
+            margin-top: 20px;
+            margin-bottom: 5px;
+            font-size: 1rem;
+        }
+
         footer { text-align: center; color: var(--text-dim); font-size: 0.85rem; margin-top: 50px; }
         
         @media (max-width: 600px) {
@@ -111,7 +123,7 @@
 
             <div class="faq-item">
                 <div class="faq-question">Is my data private?</div>
-                <div class="faq-answer">Yes. All analysis is performed 100% locally on your Mac using Apple Silicon. Your screenshots never leave your device and we do not collect any personal data.</div>
+                <div class="faq-answer">Yes. All analysis is performed 100% locally on your device using Apple Silicon. Your screenshots never leave your device and we do not collect any personal data.</div>
             </div>
 
             <div class="faq-item">
@@ -119,11 +131,33 @@
                 <div class="faq-answer">Unlike frontier LLMs (like Sonnet or Gemini), our models are domain-specific. They are trained exclusively on Balatro's unique visual effects, overlapping cards, and CRT bloom to ensure surgical precision.</div>
             </div>
 
-            <h2>Privacy Policy</h2>
-            <p class="faq-answer">
-                Blueprint for Balatro was built with a "Privacy First" philosophy. 
-                <strong>We collect zero data.</strong> There are no accounts, no trackers, and no cloud-syncing of your game screenshots. All machine learning inference happens on-device via CoreML.
-            </p>
+            <div id="privacy" class="privacy-section">
+                <h2>Privacy Policy</h2>
+                <p class="faq-answer">
+                    Blueprint was built with a "Privacy First" philosophy. We believe your game data should stay on your device.
+                </p>
+
+                <div class="privacy-sub">1. Data Collection</div>
+                <p class="faq-answer">
+                    We collect <strong>zero personal data</strong>. There are no accounts to create, and we do not track your location, device ID, or usage patterns.
+                </p>
+
+                <div class="privacy-sub">2. Image Processing</div>
+                <p class="faq-answer">
+                    When you use Vision Mode, your screenshots are processed locally using Apple's CoreML framework. 
+                    <strong>Images are never uploaded to a server</strong>, stored, or shared with third parties.
+                </p>
+
+                <div class="privacy-sub">3. In-App Purchases</div>
+                <p class="faq-answer">
+                    Transactions are handled securely by Apple via StoreKit. We do not have access to your payment information or billing details.
+                </p>
+
+                <div class="privacy-sub">4. Third-Party Analytics</div>
+                <p class="faq-answer">
+                    We do not use third-party tracking or advertising SDKs.
+                </p>
+            </div>
 
             <h2>Contact Support</h2>
             <p class="faq-answer">Need help with a bug or have a feature request? Send us an email.</p>
